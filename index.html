@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mayra | UI/UX Designer</title>
+  <meta name="description" content="Portfolio of Mayra, a UI/UX designer who designs and builds digital products.">
+  <link rel="icon" href="assets/images/brand/app-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Display: Antonio (stand-in for TT Backwards / Godger). Body: Inter Tight. Swap in css/style.css (--font-display / --font-body). -->
+  <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@300;500;700&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><span>View</span></div>
+
+  <header class="site-header">
+    <a href="#top" class="wordmark">MAYRA<sup>®</sup></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#work" class="nav__link">Work</a>
+      <a href="#services" class="nav__link">Services</a>
+      <a href="#about" class="nav__link">About</a>
+      <a href="#contact" class="nav__link">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__head">
+        <h1 class="hero__name"><span>Mayra</span></h1>
+        <p class="hero__statement">A UI/UX designer who designs and builds digital products, from first research to working code.</p>
+      </div>
+
+      <div class="hero__meta">
+        <span>UI/UX Designer &amp; Design-to-code</span>
+        <span>Based in the Netherlands</span>
+        <span>Currently at Webfluencer</span>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="work">
+      <div class="page-head">
+        <h2 class="page-head__title">Projects</h2>
+        <p class="page-head__note">A selection of my work in branding, illustration and digital design, from first idea to finished product.</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" class="filters__btn is-active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filters__btn" data-filter="branding" aria-pressed="false">Branding</button>
+        <button type="button" class="filters__btn" data-filter="web" aria-pressed="false">Web design</button>
+        <button type="button" class="filters__btn" data-filter="illustration" aria-pressed="false">Illustration</button>
+      </div>
+
+      <div class="work-grid" id="work-grid">
+        <a href="#" class="tile" data-tags="web">
+          <div class="tile__media"><img src="assets/projects/nomaisland/noma-malta.png" style="object-position: center 60%" alt="Noma Island website on a laptop and phone, showing a guest reviews section in warm brown tones, on a sunlit stone wall overlooking the sea and the fortified city of Valletta" loading="lazy"><span class="tile__arrow" aria-hidden="true">↗</span></div>
+          <h3 class="tile__title">Noma Island</h3>
+          <p class="tile__desc">Review sections and a CMS-ready blog for a restaurant website, designed to fit seamlessly into its existing style.</p>
+          <ul class="tags"><li>Web design</li><li>UI design</li></ul>
+          <template class="tile__detail">
+            <dl class="cs-meta"><div><dt>Role</dt><dd>UI &amp; web designer</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Client</dt><dd>Noma Island</dd></div><div><dt>Tools</dt><dd>Figma, Claude Code</dd></div><div><dt>Scope</dt><dd>Review sections, blog overview &amp; blog post template</dd></div></dl>
+            <section class="cs-section"><h3>The challenge</h3><div class="cs-body"><p>Noma Island, a client of Webfluencer, wanted to show what guests say about them. The website had no reviews at all: not on the homepage, and not on the Restaurant and Experience pages, where visitors decide whether to book.</p><p>They also wanted a blog they could keep up to date themselves, without needing a designer or developer for every new post.</p></div></section>
+            <section class="cs-section"><h3>My approach</h3><div class="cs-body"><p>I started by analysing the existing site: its typography, colours, spacing and the way sections are built up. Every new design had to feel as if it had always been part of the site.</p><ul class="pm__list"><li><strong>Review sections</strong> for the homepage, the Restaurant page and the Experience page.</li><li><strong>A new blog overview page</strong> listing all posts.</li><li><strong>A blog post template</strong> that works for every post and is managed in the CMS.</li></ul><p>Throughout the process I checked whether my designs were feasible to build and easy for the client to edit, so the result would keep working long after handover.</p></div></section>
+            <section class="cs-section"><h3>Review sections</h3><div class="cs-body"><p>I chose a carousel because it fits many reviews into a compact space. The section stays calm and does not push the rest of the page down, while visitors decide for themselves whether they want to read more. The overall rating (4.7/5 on Tripadvisor and Google) sits up front, so trust is built at a glance, even by people who never swipe.</p><p>The reviews are not random. For each page I selected existing guest reviews that match its content: reviews about the food on the Restaurant page and reviews about the atmosphere on the Experience page. That way every quote supports what the visitor is reading at that moment.</p><p>Each page also gets its own headline, <em>Stories from the island</em>, <em>from the deck</em> and <em>from the table</em>, and takes on that page's colours, so the same component feels at home everywhere.</p></div></section>
+            <figure class="cs-img "><img src="assets/projects/nomaisland/case-reviews-home.jpg" alt="Review section on the Noma Island homepage: the heading Stories from the island, told by our guests, a 4.7 out of 5 rating from Tripadvisor and Google, and a carousel of three review cards in brown on a cream background" loading="lazy"></figure>
+            <div class="cs-grid cs-grid--2"><figure class="cs-img "><img src="assets/projects/nomaisland/case-reviews-experience.jpg" alt="Review section on the Experience page in dark blue: Stories from the deck, told by our guests, with a review carousel and a Tripadvisor button" loading="lazy"></figure><figure class="cs-img "><img src="assets/projects/nomaisland/case-reviews-restaurant.jpg" alt="Review section on the Restaurant page in brown: Stories from the table, told by our guests, with a review carousel and a Google reviews button" loading="lazy"></figure></div>
+            <section class="cs-section"><h3>Blog &amp; CMS template</h3><div class="cs-body"><p>For the blog I designed an overview page and a single template for every post. Because the client fills it in through the CMS, the design had to work with any content: long and short titles, posts with many or few images, and texts of any length. Fixed building blocks keep every post on brand, while the team can publish on their own.</p></div></section>
+            <div class="cs-blog"><figure class="cs-img cs-blog__phone"><img src="assets/projects/nomaisland/case-blog-mobile.jpg" alt="The blog post template on mobile: body text, a photo of the Valletta waterfront at dusk with a caption, and a share button" loading="lazy"></figure><figure class="cs-img "><img src="assets/projects/nomaisland/case-blog-overview.jpg" alt="Noma Island blog overview page: a hero with the title Stories from the island and below it the latest story, Best Restaurants in Malta, with a photo, category label and a Read more link" loading="lazy"></figure><figure class="cs-img "><img src="assets/projects/nomaisland/case-blog-detail.jpg" alt="Blog post template on desktop: a full-width food photo with the category Food &amp; Drink, the title Best Restaurants in Malta and the date, followed by a large serif intro text" loading="lazy"></figure></div>
+            <section class="cs-section"><h3>The result</h3><div class="cs-body"><p>I presented the designs to the client, refined them based on their feedback and prepared them for development. Noma Island now has reviews where guests make their decision, and a blog the team can manage themselves.</p></div></section>
+            <section class="cs-section"><h3>What I learned</h3><div class="cs-body"><p>Designing within an existing style taught me that good design is often invisible: the best result is when nobody can tell where the old site ends and the new sections begin. Designing for a CMS also made me think beyond a single screen. A template is only finished when it still looks good with content the client adds months later.</p></div></section>
+          </template>
+        </a>
+
+        <a href="#" class="tile" data-tags="web">
+          <div class="tile__media"><img src="assets/projects/moodboardextension/moodboard-macbook.png" style="object-position: center 55%; transform: scale(1.05); transform-origin: 47% 55%" alt="Moodboard Chrome extension open on a floating laptop against a white background, showing a dark board with saved websites, fonts and color palettes" loading="lazy"><span class="tile__arrow" aria-hidden="true">↗</span></div>
+          <h3 class="tile__title">Moodboard Extension</h3>
+          <p class="tile__desc">A Chrome extension I built with Claude Code to keep all my design inspiration, colors and fonts in one place.</p>
+          <ul class="tags"><li>Design-to-code</li><li>Chrome extension</li></ul>
+          <template class="tile__detail">
+            <dl class="cs-meta"><div><dt>Role</dt><dd>Designer &amp; developer</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Tools</dt><dd>Claude Code, JavaScript, Chrome APIs</dd></div></dl>
+            <section class="cs-section"><h3>The challenge</h3><div class="cs-body"><p>Design inspiration ends up everywhere: bookmarks, screenshots, Pinterest boards and loose notes. When I start a project I want to see the sections, navigations, colours and fonts that inspired me in one place, neatly sorted, and be able to use them straight away.</p><p>No existing tool did all of that, so I built my own: one board with categories for screenshots and recordings, where I can also save colour palettes and typography.</p></div></section>
+            <section class="cs-section"><h3>What it does</h3><div class="cs-body"><p>A Pinterest-style board for UI/UX inspiration that lives in Chrome. Everything is stored locally in the browser.</p><ul class="pm__list"><li><strong>Save sections</strong>: click or drag a frame around a section and save it as a screenshot or a short recording.</li><li><strong>Record navigations</strong>: captures a menu closed and open, plus a video of it opening, also at mobile size.</li><li><strong>Colours &amp; fonts</strong>: grabs a site's palette (with a WCAG contrast matrix) and detects the fonts the browser really renders.</li><li><strong>Categories &amp; projects</strong>: every item gets a category, and can be linked to a project, so the board can be filtered per client.</li><li><strong>Prompt to recreate</strong>: every item gets a ready-made prompt for Claude, v0, Lovable or Cursor, built from its colours, fonts and motion.</li></ul></div></section>
+            <figure class="cs-img "><img src="assets/projects/moodboardextension/case-board.jpg" alt="The Moodboard board in dark mode: the headline Your inspiration, all in one place, a search bar for title, tag, colour or font, filters for type and category, a project dropdown, and a masonry grid of saved websites, a typeface card and a colour palette" loading="lazy"></figure>
+            <div class="cs-grid cs-grid--2"><figure class="cs-img "><img src="assets/projects/moodboardextension/case-save-section.jpg" alt="The Moodboard popup open on a website footer with the headline Let's talk: a screenshot preview, a choice between automatic, screenshot or recording, category chips with Nice website selected, a project field and a green Save button" loading="lazy"></figure><figure class="cs-img "><img src="assets/projects/moodboardextension/case-item-detail.jpg" alt="Detail view of a saved website, Class A Business Center: a large preview with tabs for live desktop and mobile, and a side panel with the category, a colour palette of twelve colours, the detected font TT Norms Pro and a prompt to recreate it in React and Tailwind CSS" loading="lazy"></figure></div>
+            <div class="cs-grid cs-grid--2"><figure class="cs-img "><img src="assets/projects/moodboardextension/case-colors.jpg" alt="The board filtered on Colours: saved palettes shown as stacked colour bars with their hex codes, each with buttons to copy, edit or delete" loading="lazy"></figure><figure class="cs-img "><img src="assets/projects/moodboardextension/case-typography.jpg" alt="The board filtered on Typography: cards with large Aa specimens for Lektorat Narrow Bold, Lektorat Narrow Semibold, Lektorat Condensed Extrabold, New Grotesk and GT Standard" loading="lazy"></figure></div>
+            <section class="cs-section"><h3>Design decisions</h3><div class="cs-body"><p>The board is dark, so the saved work stands out and colours are judged without distraction. Categories and a project filter keep a growing collection usable: when I start on a client, I only see what belongs to it.</p><p>Saving had to be faster than taking a screenshot, so there are shortcuts for everything (<code>Alt+Shift+X</code> for a section, <code>Alt+Shift+N</code> for a navigation), and pasting a link, hex code or text straight onto the board just works.</p><figure class="cs-img "><img src="assets/projects/moodboardextension/case-add.jpg" alt="The Add dialog for saving microcopy: tabs for each type of item, a text field with the example Oops, this page is on vacation, a context dropdown set to Call-to-action, an optional source link and project" loading="lazy"></figure></div></section>
+            <section class="cs-section"><h3>The result</h3><div class="cs-body"><p>I use the extension all the time, especially at the start of a new visual style or website design. All my inspiration goes into one board, and filtering by the project I am working on gives me an instant, focused moodboard to design from.</p></div></section>
+            <section class="cs-section"><h3>What I learned</h3><div class="cs-body"><p>Building my own tool with Claude Code turned out to be easier than I expected. I could focus on what the tool should do and how it should feel, while the AI helped me with the code. It showed me that as a designer I no longer have to wait for the right tool to exist: I can make it myself.</p><p>It also fits how I like to work: I try to keep up with new tools and techniques as much as possible, and learn them by putting them to use in real work.</p></div></section>
+          </template>
+        </a>
+
+        <a href="#" class="tile" data-tags="branding">
+          <div class="tile__media"><img src="assets/images/featured/tpn-cover-new.jpg" alt="The Padel Network logo over a photo of a padel player hitting a ball on a red court" loading="lazy"><span class="tile__arrow" aria-hidden="true">↗</span></div>
+          <h3 class="tile__title">The Padel Network</h3>
+          <p class="tile__desc">Logo, sub-logos, visual identity and posters for a padel network where business meets the court.</p>
+          <ul class="tags"><li>Branding</li><li>Logo design</li></ul>
+          <template class="tile__detail">
+            <dl class="cs-meta"><div><dt>Role</dt><dd>Brand designer</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Client</dt><dd>The Padel Network</dd></div><div><dt>Tools</dt><dd>Adobe Illustrator</dd></div><div><dt>Scope</dt><dd>Logo, sub-logos, visual identity, posters</dd></div></dl>
+            <section class="cs-section"><h3>The challenge</h3><div class="cs-body"><p>The Padel Network is an Amsterdam padel organisation where business meets the padel court. It runs corporate events, tournaments, competitions and training, and has a fast-growing community of players of every level. Its belief: connection happens best in motion.</p><p>That mix of business and sport asked for an identity that feels energetic and social, but still professional enough for companies, and that works everywhere: on shirts, posters, social media and at events.</p></div></section>
+            <section class="cs-section"><h3>Exploration</h3><div class="cs-body"><p>Before landing on the final wordmark I explored more than twenty typographic directions: condensed and bold, classic serifs, scripts and geometric sans-serifs, stacked and in one line. Comparing them side by side helped me find the mix of sporty energy and friendliness the brand needed.</p><figure class="cs-img "><img src="assets/projects/tpn/tpn-logo-exploration.png" alt="More than twenty black-and-white wordmark sketches for The Padel Network in different typefaces and layouts" loading="lazy"></figure></div></section>
+            <section class="cs-section"><h3>Logo &amp; identity</h3><div class="cs-body"><p>The wordmark pairs a script <em>The</em> with <em>Padel Network</em> in Minya. The script is not a font: I drew it myself, so the logo has a personal, handmade touch. Minya is playful, sporty and modern, which gives the name its energy.</p><p>Next to the full logo there is a compact <em>tpn</em> mark and an icon for small sizes and patterns.</p><p>The icon is a flower whose petals are padel rackets, coming together in one centre. It stands for what the network is about: being together and playing padel together.</p></div></section>
+            <div class="cs-grid cs-grid--2"><figure class="cs-img "><img src="assets/projects/tpn/screenshot-2026-01-28-110309.png" alt="The Padel Network logo in nine colour combinations: black, white, lime, green, teal, red, orange, navy and yellow" loading="lazy"></figure><figure class="cs-img "><img src="assets/projects/tpn/screenshot-2026-01-28-110356.png" alt="The compact tpn wordmark in nine colour combinations" loading="lazy"></figure></div>
+            <div class="cs-grid cs-grid--2"><figure class="cs-img "><img src="assets/projects/tpn/screenshot-2026-01-28-110426.png" alt="The TPN icon, a flower made of padel rackets, in eight colour combinations" loading="lazy"></figure><figure class="cs-img "><img src="assets/projects/tpn/screenshot-2026-01-28-110334.png" alt="The Padel Network logo on a pale yellow background with its clear space marked" loading="lazy"></figure></div>
+            <section class="cs-section"><h3>Sub-logos</h3><div class="cs-body"><p>Besides the main logo I designed three sub-logos for the different parts of the network: <strong>Foundation</strong>, <strong>Tournaments</strong> and <strong>Academy</strong>. Each one keeps the main logo and adds its own word underneath, so every branch is recognisable on its own while clearly belonging to the same family.</p><p>The words are not set in a font: I drew every letter by hand, so they match the character of the wordmark and make each sub-logo unique.</p></div></section>
+            <div class="cs-grid cs-grid--3"><figure class="cs-img "><img src="assets/projects/tpn/case-sublogo-foundation.jpg" alt="Sub-logo The Padel Network Foundation, with the word foundation hand-lettered in script under the wordmark" loading="lazy"></figure><figure class="cs-img "><img src="assets/projects/tpn/case-sublogo-tournaments.jpg" alt="Sub-logo The Padel Network Tournaments, with the word tournaments hand-lettered in script under the wordmark" loading="lazy"></figure><figure class="cs-img "><img src="assets/projects/tpn/case-sublogo-academy.jpg" alt="Sub-logo The Padel Network Academy, with the word academy hand-lettered in script under the wordmark" loading="lazy"></figure></div>
+            <section class="cs-section"><h3>Colour &amp; typography</h3><div class="cs-body"><p>Six brand colours, lime, green, teal, red, orange and ochre, inspired by padel courts and balls, complemented by black and white. Every colour has CMYK, RGB and HEX values, so the identity looks the same in print and on screen. I tested all combinations for contrast against WCAG, so the logo and text stay readable on every background.</p><p>For headlines and slogans the identity uses <strong>Minya Regular</strong>, the same typeface as the wordmark. Its bold, rounded shapes feel playful, sporty and modern.</p></div></section>
+            <figure class="cs-img "><img src="assets/projects/tpn/tpn-colors.png" alt="The six brand colours with their values: lime #CDD347, green #127D66, teal #006E80, red #9E1832, orange #DF4B12 and ochre #E6B045" loading="lazy"></figure>
+            <div class="cs-grid cs-grid--2"><figure class="cs-img cs-img--dark"><img src="assets/projects/tpn/tpn-black-white.png" alt="The two base colours: white #FFFFFF and black #000000, with CMYK and RGB values" loading="lazy"></figure><figure class="cs-img cs-img--dark"><img src="assets/projects/tpn/tpn-typography.png" alt="The brand typeface Minya Regular, showing the line Where passion meets the court. One network, endless rallies." loading="lazy"></figure></div>
+            <section class="cs-section"><h3>Posters</h3><div class="cs-body"><p>The poster series uses the brand colours in a bold, graphic style, with the line <em>Where passion meets the court. One network, endless rallies.</em></p></div></section>
+            <div class="cs-grid cs-grid--2"><figure class="cs-img "><img src="assets/projects/tpn/screenshot-2026-04-29-101840.png" alt="Poster in teal with padel balls casting long shadows and the line Where passion meets the court, one network, endless rallies" loading="lazy"></figure><figure class="cs-img "><img src="assets/projects/tpn/screenshot-2026-04-29-102021.png" alt="The same poster design in dark red" loading="lazy"></figure></div>
+            <section class="cs-section"><h3>In use</h3><div class="cs-body"><p>On shirts, on court and on merchandise such as co-branded overgrips, the identity holds up in real life.</p></div></section>
+            <div class="cs-grid cs-grid--3"><figure class="cs-img "><img src="assets/projects/tpn/screenshot-2026-01-28-110627.png" alt="Four padel players in red The Padel Network shirts on a padel court" loading="lazy"></figure><figure class="cs-img "><img src="assets/projects/tpn/tpn-overgrips.png" alt="A pack of Premium Padel Overgrips in black, white and red, co-branded The Padel Network and BOLD, held up on a padel court" loading="lazy"></figure><figure class="cs-img "><img src="assets/projects/tpn/screenshot-2026-01-28-110900.png" alt="A player in a black shirt with the flower icon and The Padel Network logo" loading="lazy"></figure></div>
+            <figure class="cs-img "><img src="assets/projects/tpn/screenshot-2026-01-28-111001.png" alt="Two players shaking hands over the net, one in a black The Padel Network shirt" loading="lazy"></figure>
+            <section class="cs-section"><h3>On the website</h3><div class="cs-body"><p>The logo also leads the way online: it is used in the navigation and footer of the live website <a href="https://thepadelnetwork.nl/" target="_blank" rel="noopener">thepadelnetwork.nl</a>. I designed the logo; the website itself was built by others.</p></div></section>
+            <figure class="cs-img "><img src="assets/projects/tpn/tpn-website-logo.png" alt="The live The Padel Network website with the logo in the black navigation bar and large in the footer, next to the menu, newsletter sign-up and contact details" loading="lazy"></figure>
+            <section class="cs-section"><h3>The result</h3><div class="cs-body"><p>The Padel Network was happy with the identity: a sporty design that feels strong and friendly at the same time, exactly the balance between competition and community they stand for.</p><p>Today the identity is used across the brand: on the shirts players wear on court, on the posters, and in the navigation and footer of the live website.</p></div></section>
+          </template>
+        </a>
+
+        <a href="#" class="tile" data-tags="illustration">
+          <div class="tile__media"><img src="assets/images/featured/carddeck.jpg" alt="Illustrated card deck explaining cognitive biases such as anchoring, scarcity and loss aversion, spread out on a beige surface" loading="lazy"><span class="tile__arrow" aria-hidden="true">↗</span></div>
+          <h3 class="tile__title">Cognitive Bias Cards</h3>
+          <p class="tile__desc">An illustrated card deck explaining the top 14 cognitive biases for UX designers.</p>
+          <ul class="tags"><li>Illustration</li></ul>
+          <template class="tile__detail">
+            <dl class="cs-meta"><div><dt>Role</dt><dd>Concept, illustration &amp; graphic design</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Context</dt><dd>School assignment, minor Behaviour Design</dd></div><div><dt>Tools</dt><dd>Procreate, Figma</dd></div><div><dt>Format</dt><dd>A6 card deck, 14 biases + cover</dd></div></dl>
+            <section class="cs-section"><h3>The challenge</h3><div class="cs-body"><p>During the psychology course of my Behaviour Design minor, the part about cognitive biases fascinated me most. There are hundreds of them, so I set out to dive into the most common ones and turn them into a card deck UX designers can keep at hand while designing.</p><p>Two questions guided the deck: <em>what should I watch out for in an interface?</em> and <em>how do I influence users in a good way?</em></p></div></section>
+            <section class="cs-section"><h3>The deck</h3><div class="cs-body"><p>Fourteen biases: anchoring, loss aversion, social proof, scarcity, the default effect, framing, the endowment effect, present bias, commitment &amp; consistency, the availability heuristic, mere exposure, choice overload, authority bias and the decoy effect.</p><p>Every bias gets three cards: a front with an illustration, a short explanation and an everyday example, a back with do's and don'ts for designers, and a card with the sources.</p></div></section>
+            <figure class="cs-img cs-img--bare"><img src="assets/projects/carddeck/case-cards-wide.png" alt="Five cards from the deck fanned out, with the cover Top 14 cognitieve biases voor UX-ontwerpers in the middle and the default effect and social proof cards beside it" loading="lazy"></figure>
+            <figure class="cs-img cs-img--bare"><img src="assets/projects/carddeck/case-anchoring-set.png" alt="The three cards for anchoring: the front with an illustration of a runner tied to an anchor, the back with do's and don'ts marked with ticks and crosses, and a dark blue card listing the sources" loading="lazy"></figure>
+            <section class="cs-section"><h3>Research</h3><div class="cs-body"><p>I started with desk research. Because there are so many biases, I made a plan to pick out the ones that matter most for interface design and dig deeper into those. Each bias lists its sources, such as Nielsen Norman Group and The Decision Lab, on its own card, so designers can read further.</p></div></section>
+            <section class="cs-section"><h3>Illustration style</h3><div class="cs-body"><p>I first researched a style that suits designers: creative and playful. Every bias has its own scene in deep blue, with bright accents in pink, yellow, green and orange, so the deck feels lively but stays consistent.</p><p>I wanted to practise illustrating, so I drew every illustration myself on my iPad in Procreate, often in several versions before a scene felt right. The cards themselves were laid out in Figma.</p></div></section>
+            <figure class="cs-img cs-img--bare"><img src="assets/projects/carddeck/case-all-cards.png" alt="The fronts of all fourteen cards side by side, from anchoring and loss aversion to authority bias and the decoy effect" loading="lazy"></figure>
+            <section class="cs-section"><h3>Feedback &amp; iteration</h3><div class="cs-body"><p>I tested the designs in two feedback sessions and put the feedback straight to use:</p><ul class="pm__list"><li>The explanation and the example are now clearly separated, so the front no longer reads as one block of text.</li><li>Do's and don'ts use ticks and crosses instead of bullet points, which makes them quicker and more fun to scan.</li><li>All corners are rounded, so it looks and feels like a real card.</li><li>I built the cards as components in Figma, so each card flips over with a click.</li><li>A legend shows how every front follows the S.EX.I structure: state, explain, example and illustrate.</li></ul><p>Designers also learn more from visual examples than from text alone. There was not enough time to add one to every card, so I made an example card for social proof to show how it would work.</p><figure class="cs-img "><img src="assets/projects/carddeck/case-legend-example.jpg" alt="Left: the anchoring card with labels for illustrate, state, explain and example. Right: a social proof card with two phone screens marked with a tick and a cross as a visual example" loading="lazy"></figure></div></section>
+            <div class="cs-grid cs-grid--2"><figure class="cs-img "><img src="assets/projects/carddeck/case-feedback-front.jpg" alt="The anchoring front before and after feedback: on the right the statement is bold and separated from the example, and the corners are rounded" loading="lazy"></figure><figure class="cs-img "><img src="assets/projects/carddeck/case-feedback-dos.jpg" alt="The do's and don'ts before and after feedback: bullet points replaced by ticks and crosses, with rounded corners" loading="lazy"></figure></div>
+            <section class="cs-section"><h3>The result</h3><div class="cs-body"><p>An interactive deck of fourteen biases in Figma, plus a short promo video that tells the key points in half a minute. I still use the cards when I design: they remind me to check how an interface steers people, and to do it fairly.</p><figure class="cs-img cs-video"><video controls playsinline preload="none" poster="assets/projects/carddeck/case-promo-poster.jpg" aria-label="Promo video for the Top 14 cognitive biases card deck"><source src="assets/projects/carddeck/case-promo-video.mp4" type="video/mp4"></video></figure></div></section>
+            <section class="cs-section"><h3>What I learned</h3><div class="cs-body"><p>The deck taught me to bring a lot of theory back to its essence: one bias on a small card, the whole deck in a 30-second video. The feedback showed me how much designers rely on visual examples, something I now keep in mind in every design.</p><p>And by drawing all the illustrations myself, I grew a lot more confident as an illustrator.</p></div></section>
+          </template>
+        </a>
+
+        <a href="#" class="tile tile--more" data-tags="branding">
+          <div class="tile__media"><img src="assets/images/featured/esther-geijer.jpg" alt="Logo mark for Coachingspraktijk Esther Geijer: two green hands holding a lilac sprout, over a photo of someone writing in a notebook" loading="lazy"><span class="tile__arrow" aria-hidden="true">↗</span></div>
+          <h3 class="tile__title">Esther Geijer Coaching</h3>
+          <p class="tile__desc">Logo and visual identity for a coaching practice.</p>
+          <ul class="tags"><li>Branding</li><li>Logo design</li></ul>
+          <template class="tile__detail">
+            <dl class="cs-meta"><div><dt>Role</dt><dd>Logo &amp; brand designer</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Client</dt><dd>Coachingspraktijk Esther Geijer</dd></div><div><dt>Tools</dt><dd>Adobe Illustrator</dd></div><div><dt>Scope</dt><dd>Logo, visual identity</dd></div></dl>
+            <section class="cs-section"><h3>The challenge</h3><div class="cs-body"><p>Esther Geijer is starting her own coaching practice and needed a logo and identity to launch it with: calm, warm and trustworthy, a place where people feel safe to grow.</p></div></section>
+            <section class="cs-section"><h3>The logo</h3><div class="cs-body"><p>Two green hands hold a lilac sprout: a visual metaphor for coaching, where the coach supports and the client grows. The soft colours and organic shapes keep the mark friendly and approachable.</p></div></section>
+            <div class="cs-grid cs-grid--2"><figure class="cs-img " style="aspect-ratio: 1 / 1"><img src="assets/projects/esther-geijer/case-print.jpg" alt="Two business cards for Coachingspraktijk Esther Geijer: a lilac card with the logo and white lettering, and an off-white card with the logo and grey lettering" loading="lazy"></figure><figure class="cs-img " style="aspect-ratio: 1 / 1"><img src="assets/projects/esther-geijer/foto-met-logo.jpg" alt="The logo with the name Coachingspraktijk Esther Geijer over a photo of someone writing in a notebook" loading="lazy"></figure></div>
+            <section class="cs-section"><h3>Colour &amp; typography</h3><div class="cs-body"><p>A soft palette of lilac, sage green, light green, blush pink and off-white, grounded by a warm grey. The colours are calm and gentle, so the identity feels like a safe place. Every colour has HEX, CMYK and RGB values, so it looks the same in print and on screen.</p><p>The typeface is <strong>ITC Avant Garde Gothic Pro</strong>: a geometric sans-serif with round, open letters that feel friendly and clear. Its range of weights, from light to bold, gives room for both a quiet name in the logo and strong headings.</p><figure class="cs-img "><img src="assets/projects/esther-geijer/case-typography.png" alt="The typeface ITC Avant Garde Gothic Pro shown in five weights, from extra light to bold, in warm grey" loading="lazy"></figure></div></section>
+            <figure class="cs-img "><img src="assets/projects/esther-geijer/case-colors.png" alt="The colour palette with values: lilac #C8BFD9, sage green #A8BFA3, light green #DCE8D8, blush pink #E8D6DC, off-white #F7F5F2 and warm grey #706B6B, each with CMYK and RGB" loading="lazy"></figure>
+            <section class="cs-section"><h3>The result</h3><div class="cs-body"><p>A strong, friendly-looking logo that radiates calm. Together with the soft palette and the open typeface, it gives Esther an identity that feels warm and trustworthy from the very first business card, ready to launch her new practice with.</p></div></section>
+          </template>
+        </a>
+
+        <a href="#" class="tile tile--more" data-tags="web">
+          <div class="tile__media"><img src="assets/projects/ui-audit/ui-audit-zwevend.png" style="transform: scale(1.05); transform-origin: 53% 52%" alt="UI Audit panel inside VS Code on a floating laptop against a white background, showing 34 errors, 57 warnings and 34 info items, a list of issues and a desktop layout preview with highlighted problem areas" loading="lazy"><span class="tile__arrow" aria-hidden="true">↗</span></div>
+          <h3 class="tile__title">UI Audit</h3>
+          <p class="tile__desc">A VS Code extension I built with Claude Code that scans a website for spacing, responsive and accessibility issues, shows them on a preview per device and sends them straight to Claude Code to fix.</p>
+          <ul class="tags"><li>Design-to-code</li><li>VS Code extension</li><li>Accessibility</li></ul>
+          <template class="tile__detail">
+            <dl class="cs-meta"><div><dt>Role</dt><dd>Designer &amp; developer</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Tools</dt><dd>Claude Code, VS Code API, JavaScript, Puppeteer</dd></div></dl>
+            <section class="cs-section"><h3>The challenge</h3><div class="cs-body"><p>Small UI bugs slip through easily: a button a few pixels off, spacing outside the grid, a tap target that is too small on mobile, or a link that leads nowhere. Checking every page by hand at every screen size takes hours.</p></div></section>
+            <section class="cs-section"><h3>What it does</h3><div class="cs-body"><p>A VS Code extension that scans a website or local dev server at desktop, tablet and mobile size and shows every issue in one dashboard, with the exact source file and line number.</p><ul class="pm__list"><li><strong>Layout &amp; spacing</strong>: misaligned elements, irregular gaps, inconsistent buttons and spacing outside the 4px grid.</li><li><strong>Responsive</strong>: horizontal scrolling, tap targets that are too small (WCAG 2.5.8), truncated text.</li><li><strong>Buttons &amp; links</strong>: buttons without a handler, empty links and links returning 404 or 500.</li><li><strong>Accessibility &amp; content</strong>: contrast (WCAG AA), missing alt text, inputs without a label, lorem ipsum.</li><li><strong>Backend &amp; console</strong>: JavaScript errors, failed API calls and slow endpoints.</li></ul></div></section>
+            <figure class="cs-img"><img src="assets/projects/ui-audit/ui-audit-resultaten.png" alt="The UI Audit dashboard: 34 errors, 57 warnings and 34 info items, filters per device and category, a list of issues such as tap targets that are too small on tablet, and a desktop preview with numbered markers on every problem area" loading="lazy"></figure>
+            <div class="cs-grid cs-grid--2" style="align-items: center"><figure class="cs-img"><img src="assets/projects/ui-audit/ui-audit-device-preview.png" alt="The device preview: switch between phone, tablet and desktop, pick a device such as iPhone 15 at 393 by 852 pixels, rotate or fit the view, and start a scan from the address bar" loading="lazy"></figure><figure class="cs-img"><img src="assets/projects/ui-audit/ui-audit-issue-detail.png" alt="One issue opened in detail: tap target too small, 20 by 18 pixels on tablet, with an explanation, a suggested fix to increase the padding or minimum height to 44 pixels, and the CSS selector of the element with a copy link" loading="lazy"></figure></div>
+            <section class="cs-section"><h3>From issue to fix</h3><div class="cs-body"><p>Issues can be sent straight on: <em>Copy for Claude</em> creates a complete prompt, <em>Fix with Claude Code</em> writes the issues and cropped screenshots into the project and starts Claude Code, and <em>Mail developer</em> prepares a report with screenshots. Exports are also available as Markdown, HTML, CSV or JSON.</p><p>Claude Code can then fix everything straight away in the terminal: it reads the issues and screenshots, solves them one by one in the source code, errors first, and reports per issue what it changed. Issues that do not belong to the project are left alone, with a short explanation.</p><figure class="cs-img"><img src="assets/projects/ui-audit/ui-audit-terminal-prompt.png" alt="The prompt in Claude Code in the terminal: read .ui-audit/issues.md and the screenshots in .ui-audit/shots/, then solve the issues one by one in the source code, errors first, and report what was changed per issue" loading="lazy"></figure><figure class="cs-img"><img src="assets/projects/ui-audit/ui-audit-terminal-resultaat.png" alt="Claude Code reporting per issue in the terminal: tap targets, a filter counter, an announcement bar and a currency pop-up were not changed because they do not exist in this project, and the report contained no errors, only 35 warnings" loading="lazy"></figure></div></section>
+            <section class="cs-section"><h3>Design decisions</h3><div class="cs-body"><p>A scan easily returns more than a hundred issues. Every design decision serves one goal: turning that long list into a clear next step.</p><ul class="pm__list"><li><strong>Severity first</strong>: errors, warnings and info are the first thing you see, as three large numbers in their own colour. In one glance you know how bad it is and where to start.</li><li><strong>The list and the page side by side</strong>: every issue has a number that returns as a marker on the screenshot. You don't just read what is wrong, you see where it is, without searching the page yourself.</li><li><strong>Filter by device and category</strong>: a tap target that is too small on tablet is a different problem from spacing on desktop. Filters bring 125 issues back to the handful you are working on right now.</li><li><strong>Every issue ends in a fix</strong>: each issue explains the problem in plain language, gives a concrete fix and the exact selector. The checks also separate the hard minimum from what is better: under 24px fails WCAG, 44px is what feels comfortable.</li><li><strong>Room to disagree</strong>: not every issue is a real problem. You can ignore an issue so it stops coming back, which keeps the list honest and the numbers meaningful.</li><li><strong>Show progress</strong>: the dashboard marks what is new or fixed since the last scan. With <em>Live</em> on, the site is rescanned after every save, so you see each fix land right away.</li></ul><p>Using it on my own work shaped these choices: when I am fixing issues, I want to stay in one flow, from seeing a problem to sending it to Claude Code, without switching between tools.</p></div></section>
+            <section class="cs-section"><h3>The result</h3><div class="cs-body"><p>UI Audit works on any existing website, not only on projects I built myself. Enter a URL or a local dev server and within a few minutes you have a quick check of the whole site at desktop, tablet and mobile size. On one live website it found 125 issues in a single scan, from tap targets that were too small on tablet to accessibility problems.</p><p>That makes it useful at every stage: as a quick check before handoff, as a starting point when taking over an existing site, or as a last check before going live.</p></div></section>
+            <section class="cs-section"><h3>What I learned</h3><div class="cs-body"><p>To teach a tool what "wrong" looks like, I first had to put it into exact rules myself. "That button feels a bit small" became "under 24px fails WCAG 2.5.8, 44px is comfortable". Writing those rules taught me more about accessibility than reading the guidelines ever did.</p><p>I also learned to be humble about my own work. The first time I ran the scan on a site I had designed, it found things I had looked past dozens of times. Now I check my designs with fresh eyes, or with my own tool, before I call them done.</p><p>And I learned that a good tool doesn't only find mistakes, it helps you fix them. A list of 125 problems is discouraging; one issue at a time, with a clear fix, is something you actually finish.</p></div></section>
+          </template>
+        </a>
+
+        <a href="#" class="tile tile--more" data-tags="web">
+          <div class="tile__media"><img src="assets/projects/xray/xray-laptop.png" style="transform: scale(1.05); transform-origin: 50% 52%" alt="Wireframe X-Ray on a laptop: a website turned into a grey wireframe, with margins and padding shown in colour, an info card with the section's layout and spacing, and the X-Ray toolbar at the bottom" loading="lazy"><span class="tile__arrow" aria-hidden="true">↗</span></div>
+          <h3 class="tile__title">Wireframe X-Ray</h3>
+          <p class="tile__desc">A Chrome extension I built with Claude Code that turns any website into a wireframe with one click, measures spacing like Figma and exports the structure to Figma or Claude.</p>
+          <ul class="tags"><li>Design-to-code</li><li>Chrome extension</li><li>Figma</li></ul>
+          <template class="tile__detail">
+            <dl class="cs-meta"><div><dt>Role</dt><dd>Designer &amp; developer</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Tools</dt><dd>Claude Code, JavaScript, Chrome APIs, Figma plugin API</dd></div></dl>
+            <section class="cs-section"><h3>The challenge</h3><div class="cs-body"><p>When I study a website or start a redesign, the colours, images and decoration get in the way of what I actually want to see: the structure, hierarchy and spacing. Rebuilding a page as a wireframe in Figma by hand takes a lot of time.</p></div></section>
+            <section class="cs-section"><h3>What it does</h3><div class="cs-body"><p>With one click (or <code>Alt+Shift+W</code>) any website turns into a wireframe: colours, images and shadows disappear, so only the structure, hierarchy and layout are left.</p><ul class="pm__list"><li><strong>Wireframe in one click</strong>: outlines, labels for header, nav, sections and headings, and images shown as placeholders.</li><li><strong>Inspect</strong>: hover to see margin, padding, grid columns and gaps, and click two elements to measure the distance between them, just like in Figma.</li><li><strong>Export to Figma</strong>: paste the page as named vector layers, or use the included Figma plugin to get editable frames and text layers.</li><li><strong>Export to Claude</strong>: copy the page or a single section as a readable outline, to rebuild it in code or review the spacing.</li></ul></div></section>
+            <div class="cs-grid cs-grid--2"><figure class="cs-img"><img src="assets/projects/xray/xray-voor.png" alt="The contact section of this portfolio as normal: a huge Let's talk heading, an email address, a LinkedIn link, a round Contact me button and the footer" loading="lazy"><figcaption>Before</figcaption></figure><figure class="cs-img"><img src="assets/projects/xray/xray-na.png" alt="The same contact section with X-Ray on: dashed outlines around every element, labels for the section, H2 and footer, the button shown as a crossed placeholder, and the X-Ray toolbar with Outlines, Labels, Fills, Inspect and Export" loading="lazy"><figcaption>After X-Ray</figcaption></figure></div><figure class="cs-img"><img src="assets/projects/xray/xray-inspect.png" alt="Inspect mode on the Let's talk heading: the H2 is highlighted with its 426 pixel gap hatched in pink, a 48 pixel distance to the button below, and an info card showing 1600 by 303 pixels, flex row wrap, space-between, padding 0 and margin 0" loading="lazy"></figure>
+            <section class="cs-section"><h3>From browser to Figma</h3><div class="cs-body"><p>The Figma plugin builds nested frames with fills, borders and radius, text layers in Inter with the right weight, and images as placeholders, so a live page becomes an editable wireframe in seconds.</p><figure class="cs-img"><img src="assets/projects/xray/xray-export.png" alt="The X-Ray export menu: choose the whole page or a single section, then Copy for Figma, Download SVG, Download JSON for the Figma plugin, Copy and open Claude, or Copy for Claude" loading="lazy"></figure><figure class="cs-img"><img src="assets/projects/xray/xray-figma-wireframe.png" alt="The Projects section of this portfolio exported as an editable wireframe: the Projects heading and intro, the filter buttons All, Branding, Web design and Illustration, and two project cards with crossed image placeholders, titles, descriptions and tags, all as text in Inter" loading="lazy"></figure></div></section>
+            <section class="cs-section"><h3>The result</h3><div class="cs-body"><p>X-Ray has become my way of reading websites. When a site catches my eye, I turn it into a wireframe and look past the visuals: how the grid is built, how much space sits between sections, how the hierarchy guides you from heading to button. It helps me understand site structures much faster than clicking through the code in DevTools.</p><p>It is also how I keep up with new design trends. Layouts change quickly: bento grids, oversized type, asymmetric compositions. By x-raying the newest sites I can see how those layouts actually work underneath, and take the structure, not the styling, into my own designs.</p><ul class="pm__list"><li><strong>Studying references</strong>: break down sites I admire and save their structure as a starting point in Figma.</li><li><strong>Starting a redesign</strong>: map the current site in minutes, so I can see what works and what needs to change before I design anything new.</li><li><strong>Checking my own work</strong>: x-ray my own pages to see whether the spacing and hierarchy are as consistent as I intended.</li></ul></div></section>
+            <section class="cs-section"><h3>What I learned</h3><div class="cs-body"><p>The biggest lesson was not about websites, but about my way of working: when something is hard and could be easier, I can build the tool for it myself. Rebuilding layouts by hand was slow and tedious, so instead of accepting that, I made X-Ray. With Claude Code, an idea like "I wish I could see the structure of this page" can become a working tool in a few days.</p><p>Building it also taught me how websites are really put together. To turn a page into a wireframe, I had to understand how every section, grid and gap is built in code. Now I see layouts the way a browser does, and that makes my own designs better: I choose layouts that are proven to work, with consistent spacing and a clear hierarchy, instead of guessing.</p></div></section>
+          </template>
+        </a>
+      </div>
+
+      <div class="work__more">
+        <button type="button" class="btn" id="see-more" aria-controls="work-grid" aria-expanded="false">See more <span class="arrow" aria-hidden="true">↓</span></button>
+      </div>
+    </section>
+
+    <!-- INTERLUDE / STATEMENT -->
+    <section class="statement">
+      <p class="statement__label">(Approach)</p>
+      <p class="statement__text" data-words>I design interfaces people understand at first glance, and I&nbsp;build them myself, always moving with the newest technologies.</p>
+
+      <dl class="stats">
+        <div data-reveal><dt>Projects</dt><dd data-count="8">0</dd></div>
+        <div data-reveal><dt>Disciplines</dt><dd data-count="5">0</dd></div>
+        <div data-reveal><dt>Tools</dt><dd data-count="7">0</dd></div>
+        <div data-reveal><dt>Currently</dt><dd class="stats__word">Intern<small>@ Webfluencer</small></dd></div>
+      </dl>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="services">
+      <div class="section-head">
+        <h2 class="display">What I do</h2>
+        <p class="section-head__note" data-reveal>From research to a working product.</p>
+      </div>
+      <ol class="service-list">
+        <li data-reveal><span class="n">01</span><h3>UI/UX design</h3><p>User research, flows, wireframes, Figma prototypes, usability tests and accessibility.</p></li>
+        <li data-reveal><span class="n">02</span><h3>Web design</h3><p>Responsive websites, landing pages, design systems and components.</p></li>
+        <li data-reveal><span class="n">03</span><h3>App design</h3><p>Mobile apps and wearables, from concept to clickable prototype.</p></li>
+        <li data-reveal><span class="n">04</span><h3>Branding</h3><p>Logos, colour, typography, visual identity and print.</p></li>
+        <li data-reveal><span class="n">05</span><h3>Design-to-code</h3><p>Turning my designs into working HTML, CSS and JS with Claude Code. This site included.</p></li>
+      </ol>
+    </section>
+
+    <!-- AI IN MY PROCESS -->
+    <section id="ai" class="ai">
+      <div class="page-head">
+        <h2 class="page-head__title">How I use AI</h2>
+        <p class="page-head__note">AI takes the repetitive work off my plate, so I can spend more time on research and design decisions. The tools speed things up; the choices stay mine.</p>
+      </div>
+
+      <ol class="ai-grid">
+        <li class="ai-card" data-reveal>
+          <span class="ai-card__n">01</span>
+          <h3 class="ai-card__title">Building Chrome extensions</h3>
+          <p class="ai-card__text">When the tool I need doesn't exist, I build it. With Claude Code I create small Chrome extensions that automate repetitive steps in my design workflow.</p>
+          <ul class="tags"><li>Claude Code</li><li>JavaScript</li></ul>
+        </li>
+        <li class="ai-card" data-reveal>
+          <span class="ai-card__n">02</span>
+          <h3 class="ai-card__title">A tool, never the goal</h3>
+          <p class="ai-card__text">I use AI as a tool to bring my ideas to life straight away, and to turn my designs into something I can present to a client right away. It is never the main goal: <strong>AI doesn't make everything for me, we make it together.</strong></p>
+          <ul class="tags"><li>Prototyping</li><li>Client presentations</li></ul>
+        </li>
+        <li class="ai-card" data-reveal>
+          <span class="ai-card__n">03</span>
+          <h3 class="ai-card__title">From design to code</h3>
+          <p class="ai-card__text">I turn my own Figma designs into working HTML, CSS and JavaScript, so I can test ideas in the browser instead of only in a prototype. This portfolio was built that way.</p>
+          <ul class="tags"><li>Figma</li><li>Claude Code</li><li>HTML/CSS/JS</li></ul>
+        </li>
+        <li class="ai-card" data-reveal>
+          <span class="ai-card__n">04</span>
+          <h3 class="ai-card__title">Research &amp; ideation</h3>
+          <p class="ai-card__text">I use ChatGPT and Claude as a sparring partner: structuring research notes, exploring concepts and sharpening UX copy, always checked against real users.</p>
+          <ul class="tags"><li>ChatGPT</li><li>Claude</li></ul>
+        </li>
+      </ol>
+
+      <div class="trends" data-reveal>
+        <p class="trends__label">(Always learning)</p>
+        <h3 class="trends__title">New trend? I'm on it.</h3>
+        <p class="trends__text">AI tools and design trends change every month. I don't wait for them to settle: I try new tools on real projects, keep what works and drop what doesn't. My Moodboard and UI Audit extensions both started that way.</p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+      <div class="about__visual" data-reveal>
+        <img src="assets/images/mayra-portrait-hero.jpg" alt="Portrait of Mayra in a black top, sitting in a rattan chair against a light grey background" width="820" height="620" loading="lazy">
+      </div>
+      <div class="about__body">
+        <p class="statement__label">(About)</p>
+        <h2 class="display display--sm" data-reveal>Curious, visual,<br>and hands-on.</h2>
+        <p data-reveal>Hi! I'm Mayra, 21 years old and living in the Netherlands. I study Communication and Multimedia Design at the Amsterdam University of Applied Sciences. I care about people having a pleasant experience online, and whenever I run into a confusing website, I can't help redesigning it in my head.</p>
+        <p data-reveal>I love <strong>working in a team</strong> and combining different ideas. I explore several directions before I choose one, back my choices with research and user tests, and see feedback as the fastest way to get better. And I'm <strong>curious</strong>: always learning something new and trying what's next.</p>
+        <div class="tools" data-reveal>
+          <p class="tools__label">Tools</p>
+          <ul>
+            <li><img src="assets/icons/tools/figma.webp" alt="Figma"></li>
+            <li><img src="assets/icons/tools/illustrator.png" alt="Adobe Illustrator"></li>
+            <li><img src="assets/icons/tools/blender.png" alt="Blender"></li>
+            <li><img src="assets/icons/tools/touchdesigner.png" alt="TouchDesigner"></li>
+            <li><img src="assets/icons/tools/vscode.png" alt="Visual Studio Code"></li>
+            <li><img src="assets/icons/tools/claude.svg" alt="Claude"></li>
+            <li><img src="assets/icons/tools/chatgpt.svg" alt="ChatGPT"></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <h2 class="contact__title"><span>LET'S</span> <span>TALK</span></h2>
+      <div class="contact__row">
+        <div class="contact__info">
+          <a href="mailto:mayraveer@gmail.com">mayraveer@gmail.com</a>
+          <a href="https://www.linkedin.com/in/mayra-v-9314412a0/" class="contact__social" target="_blank" rel="noopener"><img src="assets/icons/social/linkedin.png" alt="">LinkedIn</a>
+          <a href="https://github.com/mayra-v05" class="contact__social" target="_blank" rel="noopener"><img src="assets/icons/social/github.svg" alt="">GitHub</a>
+        </div>
+        <a href="mailto:mayraveer@gmail.com" class="badge" aria-label="Contact me by email">
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <defs><path id="circle" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+            <text><textPath href="#circle">CONTACT ME • CONTACT ME • CONTACT ME • </textPath></text>
+          </svg>
+          <span class="badge__core">↗</span>
+        </a>
+        <p class="contact__tag">And create<br>something good<br>together.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span class="wordmark">MAYRA<sup>®</sup></span>
+    <span>© 2026 · Designed &amp; built by Mayra</span>
+    <a href="#top" class="pill">Back to top ↑</a>
+  </footer>
+
+  <!-- PROJECT DETAIL: filled from the clicked tile by js/main.js -->
+  <dialog class="project-modal" id="project-modal" aria-labelledby="pm-title">
+    <button type="button" class="pm__close" aria-label="Close project">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="pm" tabindex="-1">
+      <div class="pm__media"><img src="" alt=""></div>
+      <div class="pm__body">
+        <div class="pm__head">
+          <h2 class="pm__title" id="pm-title"></h2>
+          <ul class="tags pm__tags"></ul>
+        </div>
+        <p class="pm__desc"></p>
+        <div class="pm__detail"></div>
+      </div>
+      <nav class="pm__next" aria-label="More projects">
+        <p class="pm__next-label">More projects</p>
+        <ul class="pm__next-list"></ul>
+      </nav>
+    </div>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
