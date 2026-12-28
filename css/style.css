@@ -272,6 +272,29 @@ h1, h2, h3, p, dl, dd { margin: 0; }
 .about__body h2 { margin-bottom: 2rem; line-height: 1.08; }
 .about__body > p strong { color: var(--ink); font-weight: 600; }
 .about__body > p { max-width: 50ch; font-size: 1.05rem; color: var(--ink-soft); margin-bottom: 1rem; }
+/* full-width row below the portrait, text and tools */
+.interviews { grid-column: 1 / -1; }
+.interviews__title { font-size: clamp(1.35rem, 2.2vw, 1.9rem); font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; margin-bottom: 1rem; }
+.interviews ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: clamp(.75rem, 1.5vw, 1.25rem); }
+.interview {
+  position: relative; display: flex; flex-direction: column; height: 100%; min-height: clamp(170px, 15vw, 210px); padding: clamp(1.5rem, 2.2vw, 2rem);
+  border-radius: clamp(16px, 2vw, 28px); background: #dcdcdc; color: var(--ink);
+  transition: transform .5s var(--ease);
+}
+.interview:hover { transform: translateY(-6px); }
+.interview:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+.interview__source { font-size: .9rem; color: var(--ink-soft); }
+.interview__title {
+  font-size: clamp(1.15rem, 1.7vw, 1.5rem); font-weight: 500; line-height: 1.3; letter-spacing: -0.02em;
+  text-wrap: balance; margin: .5rem 0 1.25rem;
+}
+.interview__cta { margin-top: auto; min-height: 48px; padding-right: 60px; display: flex; align-items: center; font-size: .9rem; font-weight: 500; line-height: 1.3; }
+.interview__arrow {
+  position: absolute; right: clamp(1.5rem, 2.2vw, 2rem); bottom: clamp(1.5rem, 2.2vw, 2rem); width: 48px; height: 48px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--surface); color: var(--ink); font-size: 1.15rem;
+  transition: transform .5s var(--ease);
+}
+.interview:hover .interview__arrow { transform: scale(1.12) rotate(45deg); }
 .tools { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
 .tools__label { font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-bottom: 1rem; }
 .tools ul { display: flex; flex-wrap: wrap; gap: .75rem; }
@@ -309,19 +332,6 @@ h1, h2, h3, p, dl, dd { margin: 0; }
   padding: 1.5rem var(--gutter) 2rem; font-size: .8rem; color: var(--muted);
 }
 .site-footer .wordmark { color: var(--ink); }
-/* articles about Mayra: own row above the wordmark */
-.site-footer__press {
-  flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem 2rem;
-  padding: 1.25rem 0; margin-bottom: .5rem;
-  border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
-}
-.site-footer__label { font-size: inherit; font-weight: 500; }
-.site-footer__press ul { display: flex; flex-wrap: wrap; gap: .5rem 2rem; }
-.site-footer__press a {
-  display: inline-block; font-size: .95rem; font-weight: 500; color: var(--ink);
-  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .4s var(--ease);
-}
-.site-footer__press a:hover, .site-footer__press a:focus-visible { background-size: 100% 1px; }
 
 /* ---------- custom cursor ---------- */
 .cursor {
@@ -517,8 +527,6 @@ html:has(.project-modal[open]) { overflow: hidden; }
   .contact__info { gap: 0; }
   .contact__info a { padding-block: 10px; background-origin: content-box; }
   .site-footer .pill { min-height: 44px; }
-  .site-footer__press ul { row-gap: 0; }
-  .site-footer__press a { padding-block: 10px; background-origin: content-box; }
 }
 /* very narrow phones: email + badge have to fit next to each other */
 @media (max-width: 340px) {
