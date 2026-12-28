@@ -309,6 +309,19 @@ h1, h2, h3, p, dl, dd { margin: 0; }
   padding: 1.5rem var(--gutter) 2rem; font-size: .8rem; color: var(--muted);
 }
 .site-footer .wordmark { color: var(--ink); }
+/* articles about Mayra: own row above the wordmark */
+.site-footer__press {
+  flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem 2rem;
+  padding: 1.25rem 0; margin-bottom: .5rem;
+  border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+}
+.site-footer__label { font-size: inherit; font-weight: 500; }
+.site-footer__press ul { display: flex; flex-wrap: wrap; gap: .5rem 2rem; }
+.site-footer__press a {
+  display: inline-block; font-size: .95rem; font-weight: 500; color: var(--ink);
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .4s var(--ease);
+}
+.site-footer__press a:hover, .site-footer__press a:focus-visible { background-size: 100% 1px; }
 
 /* ---------- custom cursor ---------- */
 .cursor {
@@ -504,6 +517,8 @@ html:has(.project-modal[open]) { overflow: hidden; }
   .contact__info { gap: 0; }
   .contact__info a { padding-block: 10px; background-origin: content-box; }
   .site-footer .pill { min-height: 44px; }
+  .site-footer__press ul { row-gap: 0; }
+  .site-footer__press a { padding-block: 10px; background-origin: content-box; }
 }
 /* very narrow phones: email + badge have to fit next to each other */
 @media (max-width: 340px) {
