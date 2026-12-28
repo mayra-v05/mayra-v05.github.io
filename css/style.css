@@ -278,12 +278,12 @@ h1, h2, h3, p, dl, dd { margin: 0; }
 .interviews ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: clamp(.75rem, 1.5vw, 1.25rem); }
 .interview {
   position: relative; display: flex; flex-direction: column; height: 100%; min-height: clamp(170px, 15vw, 210px); padding: clamp(1.5rem, 2.2vw, 2rem);
-  border-radius: clamp(16px, 2vw, 28px); background: #dcdcdc; color: var(--ink);
+  border-radius: clamp(16px, 2vw, 28px); background: var(--invert-bg); color: var(--invert-ink);
   transition: transform .5s var(--ease);
 }
 .interview:hover { transform: translateY(-6px); }
 .interview:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
-.interview__source { font-size: .9rem; color: var(--ink-soft); }
+.interview__source { font-size: .9rem; opacity: .75; }
 .interview__title {
   font-size: clamp(1.15rem, 1.7vw, 1.5rem); font-weight: 500; line-height: 1.3; letter-spacing: -0.02em;
   text-wrap: balance; margin: .5rem 0 1.25rem;
@@ -291,7 +291,7 @@ h1, h2, h3, p, dl, dd { margin: 0; }
 .interview__cta { margin-top: auto; min-height: 48px; padding-right: 60px; display: flex; align-items: center; font-size: .9rem; font-weight: 500; line-height: 1.3; }
 .interview__arrow {
   position: absolute; right: clamp(1.5rem, 2.2vw, 2rem); bottom: clamp(1.5rem, 2.2vw, 2rem); width: 48px; height: 48px; border-radius: 50%;
-  display: grid; place-items: center; background: var(--surface); color: var(--ink); font-size: 1.15rem;
+  display: grid; place-items: center; background: var(--invert-ink); color: var(--invert-bg); font-size: 1.15rem;
   transition: transform .5s var(--ease);
 }
 .interview:hover .interview__arrow { transform: scale(1.12) rotate(45deg); }
