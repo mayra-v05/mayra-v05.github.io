@@ -167,7 +167,7 @@
       cursor.style.transform = `translate(${cx}px, ${cy}px)`;
       requestAnimationFrame(loop);
     })();
-    document.querySelectorAll(".tile, .about__visual").forEach((el) => {
+    document.querySelectorAll(".tile").forEach((el) => {
       el.addEventListener("pointerenter", () => cursor.classList.add("is-view"));
       el.addEventListener("pointerleave", () => cursor.classList.remove("is-view"));
     });
